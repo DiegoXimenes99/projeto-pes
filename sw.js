@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'pes-cache-v11';
+const CACHE_NAME = 'pes-cache-v12';
 const URLS_TO_CACHE = [
   './',
   './index.html',

@@ -101,10 +101,17 @@ createApp({
   },
 
   methods: {
+    formatarMoeda(valor) {
+      return new Intl.NumberFormat('pt-BR', {
+        style: 'currency',
+        currency: 'BRL'
+      }).format(valor);
+    },
+
     // Doação com toast de confirmação
     doar(valor) {
       this.doacoes += valor;
-      this.showToast('✅ Doação de R$ ' + valor.toFixed(2) + ' registrada!', 'success');
+      this.showToast('✅ Doação de ' + this.formatarMoeda(valor) + ' registrada!', 'success');
     },
 
     // Toast notification
@@ -145,7 +152,7 @@ createApp({
       const dados = this.dadosAgradecimento;
       const assunto = encodeURIComponent('Agradecimento - Projeto Esperan\u00e7a Solid\u00e1ria');
       const contribuicao = this.doacoes > 0
-        ? 'R$ ' + this.doacoes.toFixed(2)
+        ? this.formatarMoeda(this.doacoes)
         : 'apoio com itens da lista';
       const mensagem = [
         'Nome: ' + dados.nome,

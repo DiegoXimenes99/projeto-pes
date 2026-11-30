@@ -302,7 +302,7 @@
     <!-- Navegação dentro do Vue para reatividade do menu -->
     <nav class="sticky top-0 z-40 bg-emerald-700/95 backdrop-blur -mx-4 px-4 py-2 md:py-0 shadow-md mt-0 md:rounded-b-xl" aria-label="Menu de seções">
       <button
-        class="md:hidden inline-flex items-center gap-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 px-4 py-2.5 text-white font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400 transition btn-ripple"
+        class="md:hidden inline-flex items-center gap-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 px-4 py-2.5 text-white font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400 transition btn-ripple"
         @click="menuAberto = !menuAberto"
         :aria-expanded="menuAberto.toString()"
         aria-controls="menu-principal"
@@ -314,13 +314,13 @@
       </button>
       <ul id="menu-principal" class="md:flex md:gap-1 py-1"
         :class="menuAberto ? 'block' : 'hidden md:flex'">
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#inicio">Início</a></li>
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#sobre">Sobre nós</a></li>
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#campanhas">Campanhas</a></li>
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#necessidades">Necessidades</a></li>
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#impacto">Impacto</a></li>
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#voluntarios">Voluntários</a></li>
-        <li><a class="block py-2 px-3 text-white hover:bg-emerald-600 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#contato">Contato</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#inicio">Início</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#sobre">Sobre nós</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#campanhas">Campanhas</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#necessidades">Necessidades</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#impacto">Impacto</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#voluntarios">Voluntários</a></li>
+        <li><a class="block py-2 px-3 text-white hover:bg-emerald-800 rounded-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-400" href="#contato">Contato</a></li>
       </ul>
     </nav>
     <section class="mt-4 rounded-2xl border border-emerald-100 bg-white/90 p-4 shadow-sm md:flex md:items-center md:gap-5" aria-labelledby="top-doadores-title" aria-label="Ranking demonstrativo com dados fictícios">
@@ -410,10 +410,10 @@
       <p class="mt-2 text-slate-600">Ajude-nos a alcançar nossa meta! Cada doação simulada representa um gesto de solidariedade.</p>
 
       <!-- Barra de progresso -->
-      <div class="mt-5" role="progressbar" :aria-valuenow="doacoes" aria-valuemin="0" :aria-valuemax="meta" :aria-label="'Progresso da campanha: R$ ' + doacoes + ' de R$ ' + meta">
+      <div class="mt-5" role="progressbar" :aria-valuenow="doacoes" aria-valuemin="0" :aria-valuemax="meta" :aria-label="'Progresso da campanha: ' + formatarMoeda(doacoes) + ' de ' + formatarMoeda(meta)">
         <div class="flex justify-between items-baseline mb-2">
           <span class="text-sm font-medium text-slate-600">Arrecadado</span>
-          <span class="text-sm font-semibold text-emerald-700">R$ {{ doacoes.toFixed(2) }} / R$ {{ meta.toFixed(2) }}</span>
+          <span class="text-sm font-semibold text-emerald-700">{{ formatarMoeda(doacoes) }} / {{ formatarMoeda(meta) }}</span>
         </div>
         <div class="w-full bg-emerald-100 rounded-full h-5 overflow-hidden shadow-inner">
           <div class="bg-gradient-to-r from-emerald-500 to-emerald-600 h-5 rounded-full transition-all duration-700 ease-out relative"
@@ -592,9 +592,9 @@
       <!-- Mini gráfico de barras — Doações por mês simulado -->
       <div class="mt-8">
         <h3 class="text-lg font-semibold text-slate-800 mb-4">Doações por Mês (Simulado)</h3>
-        <div class="flex items-end gap-2 h-40 bg-slate-50 rounded-xl p-4 border border-slate-100">
+        <div class="grid grid-cols-6 gap-x-2 gap-y-3 sm:flex sm:items-end sm:gap-2 h-auto sm:h-40 bg-slate-50 rounded-xl p-4 border border-slate-100">
           <div v-for="(mes, index) in graficoMensal" :key="index"
-            class="flex-1 flex flex-col items-center gap-1 justify-end h-full">
+            class="flex min-w-0 flex-col items-center gap-1 justify-end h-24 sm:flex-1 sm:h-full">
             <span class="text-xs font-bold text-emerald-700">{{ mes.valor }}</span>
             <div class="w-full rounded-t-lg transition-all duration-700 ease-out"
               :class="mes.cor"
@@ -727,7 +727,7 @@
           </label>
         </div>
         <p class="mt-4 rounded-lg bg-emerald-50 p-3 text-sm text-emerald-900">
-          <span v-if="doacoes > 0">Contribui&ccedil;&atilde;o financeira simulada: R$ {{ doacoes.toFixed(2) }}.</span>
+          <span v-if="doacoes > 0">Contribui&ccedil;&atilde;o financeira simulada: {{ formatarMoeda(doacoes) }}.</span>
           <span v-if="itensAtendidos > 0"> Itens que voc&ecirc; marcou: {{ itensSelecionados }}.</span>
           Ao continuar, seu aplicativo de e-mail abrir&aacute; uma mensagem para contato@pes.org.br; revise e confirme o envio por l&aacute;.
         </p>
