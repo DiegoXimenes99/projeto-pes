@@ -1,17 +1,21 @@
-const CACHE_NAME = 'pes-cache-v12';
+const CACHE_NAME = 'pes-cache-v13';
 const URLS_TO_CACHE = [
   './',
   './index.html',
   './main.js',
   './manifest.webmanifest',
+  './assets/css/tailwind.min.css',
+  './assets/js/vue.global.prod.js',
+  './assets/fonts/poppins-400.woff2',
+  './assets/fonts/poppins-500.woff2',
+  './assets/fonts/poppins-600.woff2',
+  './assets/fonts/poppins-700.woff2',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './img/logo-pes.png',
+  './img/logo-pes-128.png',
   './img/logo-pes.svg',
   './img/hero-solidariedade.svg',
-  './img/voluntarios.svg',
-  'https://cdn.tailwindcss.com',
-  'https://unpkg.com/vue@3/dist/vue.global.prod.js'
+  './img/voluntarios.svg'
 ];
 
 self.addEventListener('install', (event) => {

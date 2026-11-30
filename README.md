@@ -31,18 +31,21 @@ O **Projeto Esperança Solidária (PES)** é uma página demonstrativa de uma in
 
 - HTML, CSS e JavaScript
 - [Vue 3](https://vuejs.org/) para interatividade
-- [Tailwind CSS](https://tailwindcss.com/) via CDN para estilos
+- [Tailwind CSS](https://tailwindcss.com/) 3.4, compilado para um arquivo CSS estático
+- Fonte Poppins e bibliotecas servidas localmente para reduzir dependências externas
 - Manifesto PWA e service worker para recursos de instalação e cache
 
 ## Como executar localmente
 
-Como o site usa arquivos estáticos, você pode abrir `index.html` no navegador. Para testar recursos que dependem de um servidor local, inicie um servidor na pasta do projeto, por exemplo:
+Para executar o PWA e o Service Worker, sirva os arquivos por HTTP. Com Node.js instalado, instale as dependências de desenvolvimento e gere o CSS do Tailwind:
 
 ```bash
+npm install
+npm run build:css
 python -m http.server 8000
 ```
 
-Depois, acesse <http://localhost:8000>.
+Depois, acesse <http://localhost:8000>. Reexecute `npm run build:css` quando adicionar ou remover classes do Tailwind.
 
 ## Autor
 
