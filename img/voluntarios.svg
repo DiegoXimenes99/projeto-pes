@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#f0fdf4" rx="12"/>
+  <!-- Grupo de voluntários -->
+  <circle cx="120" cy="100" r="18" fill="#059669"/>
+  <rect x="110" y="120" width="20" height="35" rx="7" fill="#059669"/>
+  <circle cx="200" cy="90" r="20" fill="#047857"/>
+  <rect x="189" y="112" width="22" height="38" rx="8" fill="#047857"/>
+  <circle cx="280" cy="100" r="18" fill="#10b981"/>
+  <rect x="270" y="120" width="20" height="35" rx="7" fill="#10b981"/>
+  <!-- Caixa de doação -->
+  <rect x="165" y="160" width="70" height="50" rx="6" fill="#d97706" opacity="0.9"/>
+  <text x="200" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="bold">DOAÇÃO</text>
+  <!-- Coração sobre a caixa -->
+  <path d="M200 148 Q192 135 183 140 Q174 145 183 155 L200 168 L217 155 Q226 145 217 140 Q208 135 200 148Z" fill="#ef4444" opacity="0.85"/>
+  <!-- Texto -->
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#065f46" font-weight="bold">Seja um voluntário</text>
+</svg>
+

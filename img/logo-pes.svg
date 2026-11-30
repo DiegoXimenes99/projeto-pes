@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Mão simplificada com dois dedos cruzados em V -->
+  <path fill="#ffffff" d="M48 171 C36 162 32 149 37 136 L55 93 C59 84 67 80 75 83 C83 86 86 94 82 103 L75 121 L98 86 L124 49 C130 41 140 39 147 45 C154 51 153 60 148 68 L123 105 L137 94 C144 89 153 91 158 97 C163 103 160 112 154 118 L148 124 C156 120 165 123 168 130 C171 137 166 145 160 151 L145 166 C133 178 117 184 99 184 L76 184 C65 184 55 179 48 171Z"/>
+  <!-- Os dois dedos se cruzam em V; sem desenho de coração -->
+  <path d="M84 102 L117 55 M96 109 L145 59" fill="none" stroke="#047857" stroke-width="8" stroke-linecap="round"/>
+  <!-- Dobras dos dedos recolhidos -->
+  <path d="M145 125 L126 143 M158 143 L140 159" fill="none" stroke="#047857" stroke-width="6" stroke-linecap="round"/>
+</svg>
